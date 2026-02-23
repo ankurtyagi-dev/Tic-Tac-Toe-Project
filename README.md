@@ -21,12 +21,6 @@ A modern, interactive Tic-Tac-Toe game built with React and Vite. This classic g
 - **CSS3** - Styling and responsive design
 - **HTML5** - Semantic markup
 
-## 📸 Screenshots
-
-![Tic-Tac-Toe Game Screenshot](https://via.placeholder.com/600x400?text=Add+Your+Screenshot+Here)
-
-*Add a screenshot of your game here by replacing the placeholder image.*
-
 ## 🛠 Installation & Setup
 
 ### Prerequisites
